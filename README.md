@@ -200,7 +200,7 @@ Recommended submission workflow:
 5. Start or redeploy the app.
 6. Verify `/api/profiles` returns seeded data before submitting.
 
-## Submission placeholders
+## Submission
 
-- API base URL: `<replace-me>`
-- GitHub repo URL: `<replace-me>`
+- API base URL: https://hng14-stage2-backend-intelligence-query-engine-production.up.railway.app
+- GitHub repo URL: https://github.com/Kaycee-dev/hng14-stage2-backend-intelligence-query-engine
