@@ -1,0 +1,27 @@
+{
+  "name": "backend-stage2-intelligence-query-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HNG14 Backend Wizards Stage 2 - Intelligence Query Engine",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "migrate": "node src/migrate.js",
+    "seed": "node src/seed.js",
+    "test": "node --experimental-test-isolation=none --test test/contract.test.js test/parser.test.js test/seed.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "country-list": "^2.4.1",
+    "express": "^4.21.2",
+    "pg": "^8.13.5",
+    "uuidv7": "^1.0.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}
